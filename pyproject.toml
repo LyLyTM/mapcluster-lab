@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mapcluster-lab"
+version = "0.1.0"
+description = "Exact small-scale laboratory for map-consistent k-clustering: exact optima vs label-consistent, FORM/GMR approximation audit, merging and split extensions"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["mapcluster_lab"]
